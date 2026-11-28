@@ -27,15 +27,33 @@ If you like this project and find it useful, please consider giving it a star on
 
 ### Changed
 
-- [package]: Bump `vitest` and `@vitest/coverage-v8` to v.5.1.0.
-- [package]: Bump `oxfmt` to v.0.76.0.
-- [package]: Bump `oxlint` to v.1.91.0.
+- [package]: Bump `@vitest/coverage-v8` to v.5.1.2.
+- [package]: Bump `oxfmt` to v.0.80.0.
+- [package]: Bump `oxlint` to v.1.95.0.
 - [package]: Remove the `automator.native` flag.
-- [agents]: Update `AGENTS.md` to v.1.0.10: add a Context And Reading section and Bionic / LM Studio support.
-- [agents]: Update `.agents/README.md` to v.1.0.5 and `SHARED-AGENTS.md`: document Bionic / LM Studio.
+- [agents]: Update `AGENTS.md` to v.1.0.12.
+- [agents]: Update `.agents/README.md` to v.1.0.6.
 - [agents]: Update the `verify-agent-context` skill to v.1.0.6: report the global instructions and settings, and group skills by source.
 - [agents]: Move `git commit` and `git push` from deny to ask in the Claude Code, Codex and Antigravity settings.
-- [config]: Normalize the version headers of `.gitignore`, `.oxfmtrc.json`, `.oxlintrc.json`, `bunfig.toml`, `vitest.config.ts` and the workflows.
+- [config]: Update `.oxlintrc.json` to v.1.2.1.
+- [package]: Bump `@types/bun` to v.1.4.5.
+- [package]: Bump `@types/node` to v.26.6.11.
+- [package]: Bump `oxlint-tsgolint` to v.7.0.2009.
+- [package]: Bump `vitest` to v.5.1.2.
+- [agents]: Update `.agents/rules/testing.instructions.md`, `.claude/rules/testing/testing.instructions.md` and `.github/instructions/testing/testing.instructions.md` to v.1.0.8.
+- [agents]: Update `.antigravity/settings.json` to v.1.0.6.
+- [agents]: Update `.claude/settings.json` to v.1.0.12.
+- [codex]: Update `.codex/config.toml` to v.1.0.8.
+- [codex]: Update `.codex/rules/default.rules` to v.1.0.8.
+- [vscode]: Update `.vscode/extensions.json` to v.1.0.6.
+- [vscode]: Update `.vscode/settings.json` to v.1.0.21.
+- [config]: Update `SHARED-AGENTS.md` to v.1.0.0.
+- [styleguide]: Update `STYLEGUIDE.md` to v.1.1.1.
+- [scripts]: Update `scripts/bun-bundle.mjs` to v.2.1.1.
+- [scripts]: Update `scripts/downloads.mjs` to v.2.2.1.
+- [scripts]: Update `scripts/prepublish-clean.mjs` to v.2.2.1.
+- [config]: Add `.github/agents/matterbridge-no-delegate.agent.md`.
+- [config]: Add `.github/agents/matterbridge-orchestrator.agent.md`.
 
 <a href="https://www.buymeacoffee.com/luligugithub"><img src="https://matterbridge.io/assets/bmc-button.svg" alt="Buy me a coffee" width="80"></a>
 
